@@ -1,5 +1,6 @@
 import os
 
+# Taste of Home: one line, one trick.
 LINE = "Mom's tomato egg noodles: fry the eggs first till lacy-gold, pull them out, then simmer tomatoes in the same pan till jammy—Dad still pretends he isn't hovering for the first steaming bowl."
 
 
